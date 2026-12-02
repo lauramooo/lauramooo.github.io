@@ -6,12 +6,14 @@
         "appIDs": ["96CARA94CX.com.lauramooo.tabrat"],
         "components": [
           { "/": "/tabrat/join", "comment": "Tab Rat tap-to-join invite links" },
-          { "/": "/tabrat/join.html", "comment": "Tab Rat tap-to-join invite links" }
+          { "/": "/tabrat/join.html", "comment": "Tab Rat tap-to-join invite links" },
+          { "/": "/tabrat/add", "comment": "Tab Rat add-me links (rat QR codes)" },
+          { "/": "/tabrat/add.html", "comment": "Tab Rat add-me links (rat QR codes)" }
         ]
       },
       {
         "appID": "96CARA94CX.com.lauramooo.tabrat",
-        "paths": ["/tabrat/join", "/tabrat/join.html"]
+        "paths": ["/tabrat/join", "/tabrat/join.html", "/tabrat/add", "/tabrat/add.html"]
       }
     ]
   }
